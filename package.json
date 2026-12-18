@@ -3,6 +3,17 @@
   "version": "0.2.0",
   "description": "在 DeepSeek Harness 中直接使用商汤小浣熊（raccoonoffice-desktop）的模型：可配置账号、自动签到、默认模型与连接测试。",
   "license": "MIT",
+  "homepage": "https://github.com/90dzdbm/dsh-bm-connect-raccoon#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/90dzdbm/dsh-bm-connect-raccoon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/90dzdbm/dsh-bm-connect-raccoon/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
   "type": "module",
   "main": "lib/index.js",
   "scripts": {
