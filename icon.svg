@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Raccoon proxy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4a6b"/>
+      <stop offset="1" stop-color="#1d2438"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M30 50 22 24l24 12zM98 50l8-26-24 12z" fill="#8d99b3"/>
+  <path d="M32 48 28 32l14 8zM96 48l4-16-14 8z" fill="#f4b6a6"/>
+  <path d="M64 28c-22 0-38 16-38 38 0 21 16 36 38 36s38-15 38-36c0-22-16-38-38-38z" fill="#aab4c8"/>
+  <path d="M26 58c6-8 18-10 27-2l-5 15c-9 2-18-3-22-13zM102 58c-6-8-18-10-27-2l5 15c9 2 18-3 22-13z" fill="#2a3247"/>
+  <ellipse cx="46" cy="63" rx="5" ry="6" fill="#f8fafc"/>
+  <ellipse cx="82" cy="63" rx="5" ry="6" fill="#f8fafc"/>
+  <circle cx="47" cy="64" r="2.6" fill="#141a2a"/>
+  <circle cx="81" cy="64" r="2.6" fill="#141a2a"/>
+  <path d="M64 72c-8 0-13 5-13 10 0 5 5 8 13 8s13-3 13-8c0-5-5-10-13-10z" fill="#e7ecf5"/>
+  <ellipse cx="64" cy="80" rx="6.5" ry="4.2" fill="#2a3247"/>
+  <path d="M64 85v6m0 0c-4 4-9 3-11 0m11 0c4 4 9 3 11 0" fill="none" stroke="#2a3247" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,4 @@
+# 向 profile 注册商汤小浣熊反代插件；不修改任何已有 provider 或默认模型。
+- insert:
+    - id: dsh-bm-connect-raccoon
+      name: dsh-bm-connect-raccoon
