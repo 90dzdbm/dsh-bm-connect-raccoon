@@ -82,7 +82,7 @@
   "notice.saved": "设置已保存。",
   "notice.checkinOk": "签到操作已完成。",
   "footer.tip": "所有接口只在 DSH 本机服务内可用，由 DSH 的登录鉴权保护；插件另外校验请求来源。",
-  "footer.version": "dsh-bm-connect-raccoon · v0.2.0",
+  "footer.version": "dsh-bm-connect-raccoon · v0.2.1",
   "meta": {
     "title": "反代商汤",
     "description": "将商汤小浣熊（raccoonoffice-desktop）的模型接入 DSH：在设置侧栏「反代商汤」中配置账号、测试连接，并支持启动时自动签到和默认模型选择。"

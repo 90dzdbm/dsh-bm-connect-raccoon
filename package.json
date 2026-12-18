@@ -1,6 +1,6 @@
 {
   "name": "dsh-bm-connect-raccoon",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "在 DeepSeek Harness 中直接使用商汤小浣熊（raccoonoffice-desktop）的模型：可配置账号、自动签到、默认模型与连接测试。",
   "license": "MIT",
   "homepage": "https://github.com/90dzdbm/dsh-bm-connect-raccoon#readme",
@@ -45,7 +45,7 @@
   ],
   "engines": {
     "node": ">=22.19.0",
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-alpha.1"
   },
   "dsh": {
     "bundle": {

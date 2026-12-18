@@ -21,12 +21,14 @@
 
 | 项目 | 要求 |
 | --- | --- |
-| DSH | `^0.3.0-rc.4`（已在 0.3.0-rc.4 桌面版上开发） |
+| DSH | `>=0.3.0-alpha.1`（覆盖 0.3.0 的全部预发布版本与正式版，以及 0.4 及以上版本） |
 | Node.js | `>= 22.19.0`（运行插件的是 DSH 自带的 Electron-as-Node） |
 | 小浣熊桌面端 | 首次导入登录态时本机需已登录 `raccoonoffice-desktop`（也可手动粘贴 access_token） |
 | 网络 | 能访问 `https://xiaohuanxiong.com` |
 
-插件**没有第三方运行时依赖、没有原生模块**，复制整个文件夹到其他电脑的相同版本 DSH 上即可使用。
+兼容性说明：从 0.3.0-alpha.1 起，DSH 用 `semver.satisfies(runtimeVersion, engines.dsh, { includePrerelease: true })` 检查插件清单；本插件使用的 LLM 适配器、webServer、凭据与设置插槽接口在该版本已全部存在。0.2.1 已在 0.3.0-rc.4 桌面版上运行验证，并逐版本核对过 0.3.0-alpha.1、rc.1、rc.2、rc.3、rc.4 的相关宿主包。
+
+插件**没有第三方运行时依赖、没有原生模块**，复制整个文件夹到其他电脑的受支持版本 DSH 上即可使用。
 
 ## 安装
 

@@ -82,7 +82,7 @@
   "notice.saved": "Settings saved.",
   "notice.checkinOk": "Check-in finished.",
   "footer.tip": "All endpoints live inside the local DSH service behind its login protection; the plugin also checks the request origin.",
-  "footer.version": "dsh-bm-connect-raccoon · v0.2.0",
+  "footer.version": "dsh-bm-connect-raccoon · v0.2.1",
   "meta": {
     "title": "Raccoon proxy",
     "description": "Bring SenseTime Raccoon Office (desktop) models into DSH. Configure the account and test the connection under Raccoon proxy in the settings sidebar, with check-in on DSH startup and default model selection."
