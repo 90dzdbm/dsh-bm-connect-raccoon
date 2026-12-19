@@ -34,11 +34,11 @@ const zh = readDict('ZH')
 const en = readDict('EN')
 zh.meta = {
   title: '反代商汤',
-  description: '将商汤小浣熊（raccoonoffice-desktop）的模型接入 DSH：在设置侧栏「反代商汤」中配置账号、测试连接，并支持启动时自动签到和默认模型选择。',
+  description: '将商汤小浣熊（raccoonoffice-desktop）的模型接入 DSH：在设置侧栏「反代商汤」中网页登录或导入账号、自动续期并测试连接，支持启动时自动签到和默认模型选择。',
 }
 en.meta = {
   title: 'Raccoon proxy',
-  description: 'Bring SenseTime Raccoon Office (desktop) models into DSH. Configure the account and test the connection under Raccoon proxy in the settings sidebar, with check-in on DSH startup and default model selection.',
+  description: 'Bring SenseTime Raccoon models into DSH. Sign in through the browser or import a local account, refresh credentials automatically and test the connection under Raccoon proxy in the settings sidebar, with check-in on DSH startup and default model selection.',
 }
 
 const outDir = path.join(root, 'locale')

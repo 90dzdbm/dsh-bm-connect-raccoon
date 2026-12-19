@@ -1,7 +1,7 @@
 {
   "name": "dsh-bm-connect-raccoon",
-  "version": "0.2.1",
-  "description": "在 DeepSeek Harness 中直接使用商汤小浣熊（raccoonoffice-desktop）的模型：可配置账号、自动签到、默认模型与连接测试。",
+  "version": "0.3.0",
+  "description": "在 DeepSeek Harness 中直接使用商汤小浣熊（raccoonoffice-desktop）的模型：支持网页端登录与自动续期、本机登录态导入，以及自动签到、默认模型与连接测试。",
   "license": "MIT",
   "homepage": "https://github.com/90dzdbm/dsh-bm-connect-raccoon#readme",
   "repository": {
@@ -18,7 +18,7 @@
   "main": "lib/index.js",
   "scripts": {
     "test": "node --test",
-    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/checkin.js && node --check lib/settings.js && node --check lib/routes.js"
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/checkin.js && node --check lib/settings.js && node --check lib/routes.js && node --check lib/catalog.js && node --check lib/adapter.js && node --check lib/upstream.js && node --check lib/token-store.js && node --check lib/web-login.js && node --check lib/constants.js"
   },
   "exports": {
     ".": "./lib/index.js",
